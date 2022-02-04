@@ -1,4 +1,4 @@
-## Using Anaconda
+## Using Anaconda environments
 
 [Anaconda Documentation Here](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html)
 
@@ -11,4 +11,14 @@ Once you've created an environment and selected it within the `Environments` tab
 Sometimes, it can be highly useful to have a simple environment using python (Anaconda is a large install). 
 
 ***
+
+## Using the Python Virtual Environment
+Sometimes, you may just want a lighter-weight environment to run code. Python's virtual environment library enables this[
+[Source Site](https://www.geeksforgeeks.org/creating-python-virtual-environment-windows-linux/)
+`pip install virtualenv`<br>
+`virtualenv virtualenv_name`<br>
+`source virtualenv_name/bin/activate`<br>
+
+Boom. 
+
 
