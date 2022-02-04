@@ -13,8 +13,8 @@ Sometimes, it can be highly useful to have a simple environment using python (An
 ***
 
 ## Using the Python Virtual Environment
-Sometimes, you may just want a lighter-weight environment to run code. Python's virtual environment library enables this[
-[Source Site](https://www.geeksforgeeks.org/creating-python-virtual-environment-windows-linux/)
+Sometimes, you may just want a lighter-weight environment to run code. Python's virtual environment library enables this. <br> 
+[Source Site](https://www.geeksforgeeks.org/creating-python-virtual-environment-windows-linux/)<br>
 `pip install virtualenv`<br>
 `virtualenv virtualenv_name`<br>
 `source virtualenv_name/bin/activate`<br>
